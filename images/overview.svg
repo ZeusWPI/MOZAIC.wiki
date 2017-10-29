@@ -10,13 +10,13 @@
    xmlns="http://www.w3.org/2000/svg"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   width="268.2403mm"
+   width="296.06784mm"
    height="208.95869mm"
-   viewBox="0 0 268.2403 208.95869"
+   viewBox="0 0 296.06785 208.95869"
    version="1.1"
    id="svg8"
    inkscape:version="0.92.2 5c3e80d, 2017-08-06"
-   sodipodi:docname="mozaic-overview.svg">
+   sodipodi:docname="overview.svg">
   <defs
      id="defs2">
     <marker
@@ -110,9 +110,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="0.7"
-     inkscape:cx="537.51435"
-     inkscape:cy="267.83629"
+     inkscape:zoom="0.35"
+     inkscape:cx="215.5761"
+     inkscape:cy="306.18234"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -121,10 +121,10 @@
      inkscape:snap-path-mask="false"
      inkscape:snap-bbox="true"
      inkscape:snap-intersection-paths="true"
-     inkscape:snap-bbox-edge-midpoints="true"
+     inkscape:snap-bbox-edge-midpoints="false"
      inkscape:snap-bbox-midpoints="true"
      inkscape:bbox-nodes="true"
-     inkscape:bbox-paths="true"
+     inkscape:bbox-paths="false"
      inkscape:snap-object-midpoints="true"
      inkscape:snap-center="true"
      inkscape:snap-midpoints="true"
@@ -136,7 +136,11 @@
      inkscape:window-height="1061"
      inkscape:window-x="0"
      inkscape:window-y="19"
-     inkscape:window-maximized="0" />
+     inkscape:window-maximized="0"
+     inkscape:measure-start="0,0"
+     inkscape:measure-end="0,0"
+     inkscape:snap-perpendicular="false"
+     showguides="false" />
   <metadata
      id="metadata5">
     <rdf:RDF>
@@ -195,7 +199,7 @@
          id="g6044"
          style="stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none">
         <rect
-           style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           style="fill:#ffffff;fill-opacity:1;stroke:#1b31be;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
            id="rect4508"
            width="98.968506"
            height="98.968498"
@@ -226,22 +230,22 @@
       <g
          transform="matrix(0.27357799,0,0,0.27357799,52.358787,11.375406)"
          id="g6076"
-         style="stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none">
+         style="stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none">
         <g
            id="g6031"
-           style="stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none">
+           style="stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none">
           <rect
              id="rect5991"
              width="97.958694"
              height="197.95869"
              x="-156.6031"
              y="7.5904551"
-             style="fill:none;stroke:#000000;stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+             style="fill:none;stroke:#000000;stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
           <g
              id="g6019"
-             style="stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none">
+             style="stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none">
             <rect
-               style="fill:none;fill-opacity:1;stroke:none;stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+               style="fill:none;fill-opacity:1;stroke:none;stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
                id="rect6001"
                width="97.958694"
                height="49.495098"
@@ -249,7 +253,7 @@
                y="7.5904546" />
             <text
                xml:space="preserve"
-               style="font-style:normal;font-weight:normal;font-size:21.06513405px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none"
+               style="font-style:normal;font-weight:normal;font-size:21.06513405px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none"
                x="-136.89174"
                y="40.191143"
                id="text6005"><tspan
@@ -257,14 +261,14 @@
                  id="tspan6003"
                  x="-136.89174"
                  y="40.191143"
-                 style="stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none">client</tspan></text>
+                 style="stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none">client</tspan></text>
           </g>
         </g>
         <g
            id="g6024"
-           style="stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none">
+           style="stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none">
           <rect
-             style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             style="fill:#ffffff;fill-opacity:1;stroke:#be30ff;stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
              id="rect5993"
              width="98.968506"
              height="98.968498"
@@ -272,7 +276,7 @@
              y="57.085552" />
           <text
              xml:space="preserve"
-             style="font-style:normal;font-weight:normal;font-size:21.06513405px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none"
+             style="font-style:normal;font-weight:normal;font-size:21.06513405px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none"
              x="-175.06195"
              y="114.42294"
              id="text6009"><tspan
@@ -280,7 +284,7 @@
                id="tspan6007"
                x="-175.06195"
                y="114.42294"
-               style="stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none">bot</tspan></text>
+               style="stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none">bot</tspan></text>
         </g>
       </g>
       <rect
@@ -298,12 +302,12 @@
       <g
          id="g6136"
          transform="matrix(0.27357799,0,0,0.27357799,52.358787,77.417658)"
-         style="stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none">
+         style="stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none">
         <g
            id="g6126"
-           style="stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none">
+           style="stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none">
           <rect
-             style="fill:none;stroke:#000000;stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             style="fill:none;stroke:#000000;stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
              y="7.5904551"
              x="-156.6031"
              height="197.95869"
@@ -311,21 +315,21 @@
              id="rect6116" />
           <g
              id="g6124"
-             style="stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none">
+             style="stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none">
             <rect
                y="7.5904546"
                x="-156.6031"
                height="49.495098"
                width="97.958694"
                id="rect6118"
-               style="fill:none;fill-opacity:1;stroke:none;stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+               style="fill:none;fill-opacity:1;stroke:none;stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
             <text
                id="text6122"
                y="40.191143"
                x="-136.89174"
-               style="font-style:normal;font-weight:normal;font-size:21.06513405px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none"
+               style="font-style:normal;font-weight:normal;font-size:21.06513405px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none"
                xml:space="preserve"><tspan
-                 style="stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none"
+                 style="stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none"
                  y="40.191143"
                  x="-136.89174"
                  id="tspan6120"
@@ -334,21 +338,21 @@
         </g>
         <g
            id="g6134"
-           style="stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none">
+           style="stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none">
           <rect
              y="57.085552"
              x="-206.58736"
              height="98.968498"
              width="98.968506"
              id="rect6128"
-             style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+             style="fill:#ffffff;fill-opacity:1;stroke:#be30ff;stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
           <text
              id="text6132"
              y="114.42294"
              x="-175.06195"
-             style="font-style:normal;font-weight:normal;font-size:21.06513405px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none"
+             style="font-style:normal;font-weight:normal;font-size:21.06513405px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none"
              xml:space="preserve"><tspan
-               style="stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none"
+               style="stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none"
                y="114.42294"
                x="-175.06195"
                id="tspan6130"
@@ -370,22 +374,22 @@
       <g
          transform="matrix(0.27357799,0,0,0.27357799,52.594345,143.45686)"
          id="g6160"
-         style="stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none">
+         style="stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none">
         <g
            id="g6150"
-           style="stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none">
+           style="stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none">
           <rect
              id="rect6140"
              width="97.958694"
              height="197.95869"
              x="-156.6031"
              y="7.5904551"
-             style="fill:none;stroke:#000000;stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+             style="fill:none;stroke:#000000;stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
           <g
              id="g6148"
-             style="stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none">
+             style="stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none">
             <rect
-               style="fill:none;fill-opacity:1;stroke:none;stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+               style="fill:none;fill-opacity:1;stroke:none;stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
                id="rect6142"
                width="97.958694"
                height="49.495098"
@@ -393,7 +397,7 @@
                y="7.5904546" />
             <text
                xml:space="preserve"
-               style="font-style:normal;font-weight:normal;font-size:21.06513405px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none"
+               style="font-style:normal;font-weight:normal;font-size:21.06513405px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none"
                x="-136.89174"
                y="40.191143"
                id="text6146"><tspan
@@ -401,14 +405,14 @@
                  id="tspan6144"
                  x="-136.89174"
                  y="40.191143"
-                 style="stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none">client</tspan></text>
+                 style="stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none">client</tspan></text>
           </g>
         </g>
         <g
            id="g6158"
-           style="stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none">
+           style="stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none">
           <rect
-             style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             style="fill:#ffffff;fill-opacity:1;stroke:#be30ff;stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
              id="rect6152"
              width="98.968506"
              height="98.968498"
@@ -416,7 +420,7 @@
              y="57.085552" />
           <text
              xml:space="preserve"
-             style="font-style:normal;font-weight:normal;font-size:21.06513405px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none"
+             style="font-style:normal;font-weight:normal;font-size:21.06513405px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none"
              x="-175.06195"
              y="114.42294"
              id="text6156"><tspan
@@ -424,7 +428,7 @@
                id="tspan6154"
                x="-175.06195"
                y="114.42294"
-               style="stroke-width:1.82763241;stroke-miterlimit:4;stroke-dasharray:none">bot</tspan></text>
+               style="stroke-width:1.82763243;stroke-miterlimit:4;stroke-dasharray:none">bot</tspan></text>
         </g>
       </g>
       <rect
@@ -548,5 +552,76 @@
          x="-0.53814203"
          y="169.98457"
          style="stroke-width:0.12417173">TCP connection</tspan></text>
+    <g
+       id="g1152"
+       transform="translate(-8.9157423,2.7887945)">
+      <g
+         transform="translate(91.472997,236.68977)"
+         id="g1138">
+        <rect
+           transform="matrix(0.273578,0,0,0.273578,3.4574394,143.45686)"
+           style="fill:#be30ff;fill-opacity:1;stroke:none;stroke-width:1.59874761;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           id="rect1055"
+           width="36.552647"
+           height="36.552647"
+           x="254.04027"
+           y="-779.71136" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+           x="84.252403"
+           y="-62.71389"
+           id="text1074"><tspan
+             sodipodi:role="line"
+             id="tspan1072"
+             x="84.252403"
+             y="-62.71389"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.76111126px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332">participants</tspan></text>
+      </g>
+      <g
+         transform="translate(92.475255,226.1156)"
+         id="g1133">
+        <rect
+           y="-46.068024"
+           x="71.955009"
+           height="10"
+           width="10"
+           id="rect1059"
+           style="fill:#1b31be;fill-opacity:1;stroke:none;stroke-width:0.43738216;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+           x="83.526779"
+           y="-38.926895"
+           id="text1078"><tspan
+             sodipodi:role="line"
+             id="tspan1076"
+             x="83.526779"
+             y="-38.926895"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.76111126px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332">game designer</tspan></text>
+      </g>
+      <g
+         transform="translate(91.472997,218.94908)"
+         id="g1128">
+        <rect
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.43738216;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           id="rect1061"
+           width="10"
+           height="10"
+           x="72.957268"
+           y="-25.688725" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+           x="84.195557"
+           y="-17.863573"
+           id="text1082"><tspan
+             sodipodi:role="line"
+             id="tspan1080"
+             x="84.195557"
+             y="-17.863573"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.76111126px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332">MOZAIC</tspan></text>
+      </g>
+    </g>
   </g>
 </svg>
