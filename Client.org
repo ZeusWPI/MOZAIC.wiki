@@ -1,0 +1,11 @@
+The client will be the component that the user interacts with most, managing his
+bots for him, and managing the connection with the MOZAIC server (and everything
+that relates to this, such as matchmaking). Ideally, it will also serve as a
+debugger and a visualizer.
+
+Currently, we have a visualizer for planetwars, which is being ported to
+React.js for easy reuse.
+
+We aim to write the client in electron, so that we can reuse code from the
+website (such as the visualizer). We need electron because the client should run
+processes - the users bot.
