@@ -1,0 +1,6 @@
+The game server is currently entirely entangled with the planetwars game
+implementation. We aim to keep it this way as long as planetwars is the only
+game we need, and we'll extract generally useful utilities as we go.
+
+At the moment, the game server is being rewritten in tokio, so that we can play
+multiple games simultaneously.
