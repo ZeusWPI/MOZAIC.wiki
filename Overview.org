@@ -12,11 +12,11 @@ entirely clear yet at this stage.
 
 MOZAIC will consist of a client that provides the main UI to an user, running
 their bots and connecting the bot to the game server, so that the bot itself
-will not have to handle networking.
+will not have to handle networking. [[Client][wiki page]]
 
 The main component will of course be the game server, that will - in cooperation
 with the game implementation - handle matchmaking, resolve and track matches,
-and rank bots.
+and rank bots. [[Game server][wiki page]]
 
 Finally, we'd like to provide a website that will at least perform the boring
 parts of providing a home page for your game, such as registration and account
