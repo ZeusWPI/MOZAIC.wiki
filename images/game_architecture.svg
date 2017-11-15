@@ -9,13 +9,13 @@
    xmlns="http://www.w3.org/2000/svg"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   width="290.79581mm"
-   height="120.17039mm"
-   viewBox="0 0 58.159162 24.034079"
+   width="290.78244mm"
+   height="115.48863mm"
+   viewBox="0 0 290.78245 115.48863"
    version="1.1"
    id="svg8"
    inkscape:version="0.92.2 5c3e80d, 2017-08-06"
-   sodipodi:docname="mozaic_game_architecture.svg">
+   sodipodi:docname="game_architecture.svg">
   <defs
      id="defs2" />
   <sodipodi:namedview
@@ -25,12 +25,12 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="1"
-     inkscape:cx="-111.83078"
-     inkscape:cy="464.4998"
+     inkscape:zoom="2"
+     inkscape:cx="475.56522"
+     inkscape:cy="127.70117"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
-     showgrid="false"
+     showgrid="true"
      inkscape:window-width="1920"
      inkscape:window-height="1061"
      inkscape:window-x="0"
@@ -48,10 +48,12 @@
        id="grid10"
        empspacing="10"
        units="mm"
-       spacingx="0.1"
-       spacingy="0.1"
-       originx="-4.4068766"
-       originy="-31.345305" />
+       spacingx="0.02"
+       spacingy="0.02"
+       originx="116.37214"
+       originy="-50.707214"
+       color="#ff4300"
+       opacity="0.1254902" />
   </sodipodi:namedview>
   <metadata
      id="metadata5">
@@ -69,10 +71,10 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1"
-     transform="translate(-6.0343835,-4.1031017)">
+     transform="translate(110.33775,42.092348)">
     <g
        id="g1109"
-       transform="translate(0.09354433,6.7351921)">
+       transform="matrix(5,0,0,5,-140.04195,-32.091955)">
       <g
          transform="translate(-1)"
          id="g969">
@@ -162,14 +164,9 @@
         </g>
       </g>
     </g>
-    <path
-       inkscape:connector-curvature="0"
-       id="path1027"
-       d="m 24.093544,12.235192 h 9.4"
-       style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     <g
        id="g1039"
-       transform="matrix(-1,0,0,1,39.893544,4.9351921)">
+       transform="matrix(-5,0,0,5,58.958049,-43.591955)">
       <path
          sodipodi:nodetypes="cccc"
          inkscape:connector-curvature="0"
@@ -184,7 +181,7 @@
     </g>
     <g
        id="g1153"
-       transform="translate(0.09354433,10.735192)">
+       transform="matrix(5,0,0,5,-140.04195,-12.091956)">
       <g
          id="g1129"
          transform="translate(-1)">
@@ -265,7 +262,7 @@
     </g>
     <g
        id="g1167"
-       transform="translate(18.293544,7.4351921)">
+       transform="matrix(5,0,0,5,-48.746151,-25.431895)">
       <g
          id="g1159">
         <path
@@ -297,7 +294,7 @@
       </g>
     </g>
     <g
-       transform="translate(0.09354433,14.735192)"
+       transform="matrix(5,0,0,5,-140.04195,7.908044)"
        id="g1211">
       <g
          transform="translate(-1)"
@@ -378,7 +375,7 @@
       </g>
     </g>
     <g
-       transform="translate(18.293544,11.435192)"
+       transform="matrix(5,0,0,5,-48.746151,-5.431896)"
        id="g1225">
       <g
          id="g1217">
@@ -412,268 +409,278 @@
     </g>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       x="50"
-       y="10"
+       style="font-style:normal;font-weight:normal;font-size:52.91666412px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.32291663"
+       x="109.78613"
+       y="-12.607856"
        id="text1231"><tspan
          sodipodi:role="line"
          id="tspan1229"
-         x="50"
-         y="19.36377"
-         style="stroke-width:0.26458332" /></text>
+         x="109.78613"
+         y="34.210991"
+         style="stroke-width:1.32291663" /></text>
     <g
-       id="g1424">
-      <g
-         transform="translate(7.0935443,6.7351921)"
-         id="g953">
-        <text
-           xml:space="preserve"
-           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:1.1058172px;line-height:1.25;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.01077204"
-           x="30.490513"
+       id="g953"
+       transform="matrix(5,0,0,5,-105.04195,-32.091955)">
+      <text
+         id="text939"
+         y="5.2192259"
+         x="30.490513"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:1.1058172px;line-height:1.25;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.01077204"
+         xml:space="preserve"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:1.1058172px;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;stroke-width:0.01077204"
            y="5.2192259"
-           id="text939"><tspan
-             sodipodi:role="line"
-             id="tspan937"
-             x="30.490513"
-             y="5.2192259"
-             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:1.1058172px;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;stroke-width:0.01077204">client</tspan><tspan
-             sodipodi:role="line"
-             x="30.490513"
-             y="6.6014972"
-             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:1.1058172px;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;stroke-width:0.01077204"
-             id="tspan943">controller</tspan></text>
-        <g
-           id="g946">
-          <rect
-             style="fill:none;stroke:#000000;stroke-width:0.1183216;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-             id="rect941"
-             width="7"
-             height="3"
-             x="27"
-             y="4" />
-        </g>
+           x="30.490513"
+           id="tspan937"
+           sodipodi:role="line">client</tspan><tspan
+           id="tspan943"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:1.1058172px;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;stroke-width:0.01077204"
+           y="6.6014972"
+           x="30.490513"
+           sodipodi:role="line">controller</tspan></text>
+      <g
+         id="g946">
+        <rect
+           y="4"
+           x="27"
+           height="3"
+           width="7"
+           id="rect941"
+           style="fill:none;stroke:#000000;stroke-width:0.1183216;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
       </g>
+    </g>
+    <g
+       id="g1147"
+       transform="matrix(5,0,0,5,-140.21387,-62.607856)">
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         d="m 24.034384,11.10318 h 9.4"
+         id="path1027"
+         inkscape:connector-curvature="0" />
       <path
          style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
-         d="m 33.493544,12.235192 -0.2,0.3 0.8,-0.3 -0.8,-0.3"
+         d="m 33.434384,11.10318 -0.2,0.3 0.8,-0.3 -0.8,-0.3"
          id="path1025"
          inkscape:connector-curvature="0"
          sodipodi:nodetypes="cccc" />
-      <path
-         sodipodi:nodetypes="cccc"
-         inkscape:connector-curvature="0"
-         id="path1252"
-         d="m 46.493544,16.235192 -0.2,0.3 0.8,-0.3 -0.8,-0.3"
-         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1" />
-      <g
-         id="g1121"
-         transform="translate(7.0935443,10.735192)">
-        <text
-           id="text1115"
-           y="5.2192259"
-           x="30.490513"
-           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:1.1058172px;line-height:1.25;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.01077204"
-           xml:space="preserve"><tspan
-             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:1.1058172px;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;stroke-width:0.01077204"
-             y="5.2192259"
-             x="30.490513"
-             id="tspan1111"
-             sodipodi:role="line">client</tspan><tspan
-             id="tspan1113"
-             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:1.1058172px;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;stroke-width:0.01077204"
-             y="6.6014972"
-             x="30.490513"
-             sodipodi:role="line">controller</tspan></text>
-        <g
-           id="g1119">
-          <rect
-             y="4"
-             x="27"
-             height="3"
-             width="7"
-             id="rect1117"
-             style="fill:none;stroke:#000000;stroke-width:0.1183216;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-        </g>
-      </g>
-      <g
-         transform="translate(7.0935443,14.735192)"
-         id="g1179">
-        <text
-           xml:space="preserve"
-           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:1.1058172px;line-height:1.25;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.01077204"
-           x="30.490513"
-           y="5.2192259"
-           id="text1173"><tspan
-             sodipodi:role="line"
-             id="tspan1169"
-             x="30.490513"
-             y="5.2192259"
-             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:1.1058172px;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;stroke-width:0.01077204">client</tspan><tspan
-             sodipodi:role="line"
-             x="30.490513"
-             y="6.6014972"
-             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:1.1058172px;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;stroke-width:0.01077204"
-             id="tspan1171">controller</tspan></text>
-        <g
-           id="g1177">
-          <rect
-             style="fill:none;stroke:#000000;stroke-width:0.1183216;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-             id="rect1175"
-             width="7"
-             height="3"
-             x="27"
-             y="4" />
-        </g>
-      </g>
-      <g
-         transform="translate(0.00471993,6.2351921)"
-         id="g1250">
-        <text
-           transform="translate(-2)"
-           xml:space="preserve"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.13545847px;line-height:1.25;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.48356625"
-           x="49.973789"
-           y="11.062135"
-           id="text1235"><tspan
-             sodipodi:role="line"
-             id="tspan1233"
-             x="49.973789"
-             y="11.062135"
-             style="stroke-width:0.48356625">game</tspan></text>
-        <rect
-           style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.1;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-           id="rect1227"
-           width="11"
-           height="6"
-           x="47.088825"
-           y="7" />
-      </g>
+    </g>
+    <path
+       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.32291663;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
+       d="m 91.958043,15.90962 -1,1.5 4,-1.5 -4,-1.5"
+       id="path1252"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccc" />
+    <g
+       transform="matrix(5,0,0,5,-105.04195,-12.091956)"
+       id="g1121">
       <text
-         id="text1280"
-         y="15.848166"
-         x="44.598534"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:0.97255069px;line-height:1.25;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.11372202"
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:1.1058172px;line-height:1.25;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.01077204"
+         x="30.490513"
+         y="5.2192259"
+         id="text1115"><tspan
+           sodipodi:role="line"
+           id="tspan1111"
+           x="30.490513"
+           y="5.2192259"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:1.1058172px;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;stroke-width:0.01077204">client</tspan><tspan
+           sodipodi:role="line"
+           x="30.490513"
+           y="6.6014972"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:1.1058172px;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;stroke-width:0.01077204"
+           id="tspan1113">controller</tspan></text>
+      <g
+         id="g1119">
+        <rect
+           style="fill:none;stroke:#000000;stroke-width:0.1183216;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           id="rect1117"
+           width="7"
+           height="3"
+           x="27"
+           y="4" />
+      </g>
+    </g>
+    <g
+       id="g1179"
+       transform="matrix(5,0,0,5,-105.04195,7.908044)">
+      <text
+         id="text1173"
+         y="5.2192259"
+         x="30.490513"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:1.1058172px;line-height:1.25;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.01077204"
          xml:space="preserve"><tspan
-           style="text-align:center;text-anchor:middle;stroke-width:0.11372202"
-           y="15.848166"
-           x="44.598534"
-           id="tspan1278"
-           sodipodi:role="line">message</tspan><tspan
-           id="tspan1282"
-           style="text-align:center;text-anchor:middle;stroke-width:0.11372202"
-           y="17.063854"
-           x="44.598534"
-           sodipodi:role="line">channel</tspan></text>
-      <path
-         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
-         d="m 37.593544,18.335192 -0.3,0.2 0.3,-0.8 0.3,0.8"
-         id="path1284"
-         inkscape:connector-curvature="0"
-         sodipodi:nodetypes="cccc" />
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:1.1058172px;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;stroke-width:0.01077204"
+           y="5.2192259"
+           x="30.490513"
+           id="tspan1169"
+           sodipodi:role="line">client</tspan><tspan
+           id="tspan1171"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:1.1058172px;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;stroke-width:0.01077204"
+           y="6.6014972"
+           x="30.490513"
+           sodipodi:role="line">controller</tspan></text>
+      <g
+         id="g1177">
+        <rect
+           y="4"
+           x="27"
+           height="3"
+           width="7"
+           id="rect1175"
+           style="fill:none;stroke:#000000;stroke-width:0.1183216;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      </g>
+    </g>
+    <g
+       id="g1250"
+       transform="matrix(5,0,0,5,-140.48608,-34.59038)">
+      <text
+         id="text1235"
+         y="11.062135"
+         x="49.973789"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.13545847px;line-height:1.25;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.48356625"
+         xml:space="preserve"
+         transform="translate(-2)"><tspan
+           style="stroke-width:0.48356625"
+           y="11.062135"
+           x="49.973789"
+           id="tspan1233"
+           sodipodi:role="line">game</tspan></text>
+      <rect
+         y="7"
+         x="47.088825"
+         height="6"
+         width="11"
+         id="rect1227"
+         style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.1;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.86275339px;line-height:1.25;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.56861007"
+       x="82.482986"
+       y="13.974491"
+       id="text1280"><tspan
+         sodipodi:role="line"
+         id="tspan1278"
+         x="82.482986"
+         y="13.974491"
+         style="text-align:center;text-anchor:middle;stroke-width:0.56861007">message</tspan><tspan
+         sodipodi:role="line"
+         x="82.482986"
+         y="20.052933"
+         style="text-align:center;text-anchor:middle;stroke-width:0.56861007"
+         id="tspan1282">channel</tspan></text>
+    <path
+       sodipodi:nodetypes="cccc"
+       inkscape:connector-curvature="0"
+       id="path1284"
+       d="m 47.458049,25.909619 -1.5,1 1.5,-4 1.5,4"
+       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.32291663;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       sodipodi:nodetypes="cccc"
+       inkscape:connector-curvature="0"
+       id="path1288"
+       d="m 42.458049,45.909619 -1.5,1 1.5,-4 1.5,4"
+       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.32291663;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1" />
+    <g
+       id="g1152"
+       transform="matrix(5,0,0,5,-145.21387,-67.60628)">
       <path
          sodipodi:nodetypes="cccc"
          inkscape:connector-curvature="0"
          id="path1286"
-         d="m 38.593544,14.335192 -0.3,0.2 0.3,-0.8 0.3,0.8"
+         d="m 39.534383,14.70318 -0.3,0.2 0.3,-0.8 0.3,0.8"
          style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1" />
-      <path
-         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1"
-         d="m 36.593544,22.335192 -0.3,0.2 0.3,-0.8 0.3,0.8"
-         id="path1288"
-         inkscape:connector-curvature="0"
-         sodipodi:nodetypes="cccc" />
       <path
          inkscape:connector-curvature="0"
          id="path1290"
-         d="m 38.593543,14.335192 v 0.4"
+         d="m 39.534382,14.70318 v 0.4"
          style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-      <path
-         inkscape:connector-curvature="0"
-         id="path1292"
-         d="m 38.593543,17.735192 v 1"
-         style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-      <path
-         inkscape:connector-curvature="0"
-         id="path1294"
-         d="m 37.593543,18.335192 v 0.4"
-         style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-      <path
-         inkscape:connector-curvature="0"
-         id="path1304"
-         d="m 41.093545,12.135192 h 1 v 4.1"
-         style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-      <path
-         inkscape:connector-curvature="0"
-         id="path1306"
-         d="m 41.093544,16.235192 h 1"
-         style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-      <path
-         inkscape:connector-curvature="0"
-         id="path1308"
-         d="m 41.093544,20.235192 h 1 v -4"
-         style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-      <path
-         inkscape:connector-curvature="0"
-         id="path1310"
-         d="m 46.493544,16.235192 h -4.4"
-         style="fill:none;stroke:#000000;stroke-width:0.08291564;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-      <path
-         sodipodi:nodetypes="ccccc"
-         inkscape:connector-curvature="0"
-         id="path1312"
-         d="m 58.093544,16.235192 h 1.499999 v 7 h -22 l 1e-6,-1.5"
-         style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-      <path
-         sodipodi:nodetypes="ccccc"
-         inkscape:connector-curvature="0"
-         id="path1314"
-         d="m 58.093544,16.435192 h 1.299998 v 6.6 H 38.593544 v -1.3"
-         style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-      <path
-         inkscape:connector-curvature="0"
-         id="path1316"
-         d="m 58.093544,16.035192 h 1.7 v 7.4 H 36.593545 v -1.1"
-         style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-      <text
-         xml:space="preserve"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:0.97255069px;line-height:1.25;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.11372202"
-         x="44.585949"
-         y="22.736198"
-         id="text1328"><tspan
-           sodipodi:role="line"
-           x="44.585949"
-           y="22.736198"
-           style="text-align:center;text-anchor:middle;stroke-width:0.11372202"
-           id="tspan1326">control</tspan></text>
-      <text
-         id="text1334"
-         y="24.384087"
-         x="44.595921"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:0.97255069px;line-height:1.25;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.11372202"
-         xml:space="preserve"><tspan
-           id="tspan1332"
-           style="text-align:center;text-anchor:middle;stroke-width:0.11372202"
-           y="24.384087"
-           x="44.595921"
-           sodipodi:role="line">channels</tspan></text>
     </g>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 52.458049,22.909619 v 5"
+       id="path1292"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 52.458039,30.908044 v 2"
+       id="path1294"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 64.958048,-4.5903803 h 5 V 15.90962"
+       id="path1304"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 64.958043,15.90962 h 5"
+       id="path1306"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 64.958043,35.90962 h 5 v -20"
+       id="path1308"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.4145782;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 91.958043,15.90962 h -22"
+       id="path1310"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 149.95805,15.409619 h 12.5 v 40 H 47.458049 V 42.909644"
+       id="path1312"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="ccccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 149.95805,17.909619 h 10 c -2e-5,-0.24985 0,21.666665 0,35 H 52.458049 v -10"
+       id="path1314"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="ccccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 149.95805,12.909619 h 15 v 45 H 42.458049 v -12"
+       id="path1316"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="ccccc" />
+    <text
+       id="text1328"
+       y="51.163792"
+       x="91.026039"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.86275339px;line-height:1.25;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.56861007"
+       xml:space="preserve"><tspan
+         id="tspan1326"
+         style="text-align:center;text-anchor:middle;stroke-width:0.56861007"
+         y="51.163792"
+         x="91.026039"
+         sodipodi:role="line">control channels</tspan></text>
     <rect
-       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.2;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.97332859;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        id="rect1336"
-       width="30.999998"
-       height="18.999998"
-       x="32.093548"
-       y="8.0371828" />
+       width="154.99998"
+       height="90"
+       x="19.958038"
+       y="-22.090384" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.14725256px;line-height:1.25;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.48494536"
-       x="42.027397"
-       y="7.0471263"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:20.73626328px;line-height:1.25;font-family:'Gentium Book Basic';-inkscape-font-specification:'Gentium Book Basic, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:2.42472672"
+       x="69.627281"
+       y="-27.372225"
        id="text1340"><tspan
          sodipodi:role="line"
          id="tspan1338"
-         x="42.027397"
-         y="7.0471263"
-         style="stroke-width:0.48494536">server</tspan></text>
+         x="69.627281"
+         y="-27.372225"
+         style="stroke-width:2.42472672">server</tspan></text>
+    <path
+       inkscape:connector-curvature="0"
+       id="path1154"
+       d="m 58.458049,29.409619 v 5"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 47.458049,25.909619 v 2"
+       id="path1158"
+       inkscape:connector-curvature="0" />
   </g>
 </svg>
