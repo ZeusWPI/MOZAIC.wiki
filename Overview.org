@@ -1,25 +1,49 @@
-[[https://rawgit.com/wiki/ZeusWPI/MOZAIC/images/overview.svg]]
-This diagram shows the architecture of the project core.
+MOZAIC provides shared software architecture for hosting AI competitions. That
+is, it does not aim to simplifiy the game implementation itself, but rather the
+components that live around it, such as data storage, connection management,
+raking, matchmaking, et cetera.
 
-MOZAIC is intended to be a framework that provides shared sotware infrastructure
-for hosting AI competitions. That is, it does not aim to simplify implementing
-the game per se, but aims more at the components that live around it:
-connecting and communicating with bots, logging, persistent data, ranking,
-matchmaking, et cetera. It aims to be quite flexible at this, leaving much
-responsibility (and thus ability) with the game implementer. How much exactly
-MOZAIC should handle, and how much will become the game's responsibility, is not
-entirely clear yet at this stage.
+This scheme shows how a match will traverse the MOZAIC architecture:
 
-MOZAIC will consist of a client that provides the main UI to an user, running
-their bots and connecting the bot to the game server, so that the bot itself
-will not have to handle networking. [[Client][wiki page]]
+[[https://rawgit.com/wiki/ZeusWPI/MOZAIC/images/match_flow.svg]]
 
-The main component will of course be the game server, that will - in cooperation
-with the game implementation - handle matchmaking, resolve and track matches,
-and rank bots. [[Game server][wiki page]]
 
-Finally, we'd like to provide a website that will at least perform the boring
-parts of providing a home page for your game, such as registration and account
-management. Of course, we would like to provide as much as possible but we'll
-have to examine what is possible without making too much assumptions about the
-game.
+* Match creation
+
+The lobby and matchmaker cooperate to define matches that should be executed.
+
+** Lobby
+
+Clients connect to then lobby, and signal their status (for example available to
+play, actively looking for a game, or just idle).
+
+Clients could also directly challenge each other, for example when you want to
+test your bot against your friend's.
+
+** Matchmaker
+
+The matchmakers pulls bots from the lobby, and tries to make matches.
+
+* Match execution
+
+The 'match execution' component executes match configs.
+
+** Filer
+
+The filer is responsible for all data storage, notably handling database access
+and log files. The filer provides a 'data access context' for a game. That is, a
+game always executes in the context of a filer. 
+
+The filer will create all required log handles and pass them to the game
+setup. After the game finishes, the filer will store the match information and
+outcome, along with the log files created.
+
+** Game setup
+
+Given a match config and the required logging handles, the game setup creates
+the actual game structure. It prompts the clients to start their bots, and when
+all bots connected, the game will be started.
+
+** Game
+
+The actual game implementation. Refer to its [[Game server][wiki page]] for more information.
