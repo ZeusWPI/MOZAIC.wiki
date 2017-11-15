@@ -1,7 +1,7 @@
 MOZAIC provides shared software architecture for hosting AI competitions. That
 is, it does not aim to simplifiy the game implementation itself, but rather the
 components that live around it, such as data storage, connection management,
-raking, matchmaking, et cetera.
+ranking, matchmaking, et cetera.
 
 This scheme shows how a match will traverse the MOZAIC architecture:
 
@@ -14,7 +14,7 @@ The lobby and matchmaker cooperate to define matches that should be executed.
 
 ** Lobby
 
-Clients connect to then lobby, and signal their status (for example available to
+Clients connect to the lobby, and signal their status (for example available to
 play, actively looking for a game, or just idle).
 
 Clients could also directly challenge each other, for example when you want to
