@@ -25,12 +25,12 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="4"
-     inkscape:cx="554.55243"
-     inkscape:cy="142.55116"
+     inkscape:zoom="1.4142136"
+     inkscape:cx="232.48954"
+     inkscape:cy="236.82586"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
-     showgrid="true"
+     showgrid="false"
      inkscape:window-width="1920"
      inkscape:window-height="1061"
      inkscape:window-x="0"
@@ -262,7 +262,7 @@
     </g>
     <g
        id="g1167"
-       transform="matrix(5,0,0,5,-48.746151,-25.431895)">
+       transform="matrix(5,0,0,5,-49.36561,-28.591956)">
       <g
          id="g1159">
         <path
@@ -375,7 +375,7 @@
       </g>
     </g>
     <g
-       transform="matrix(5,0,0,5,-48.746151,-5.431896)"
+       transform="matrix(5,0,0,5,-48.746151,-8.5919558)"
        id="g1225">
       <g
          id="g1217">
