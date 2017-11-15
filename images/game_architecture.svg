@@ -25,9 +25,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="2"
-     inkscape:cx="475.56522"
-     inkscape:cy="127.70117"
+     inkscape:zoom="4"
+     inkscape:cx="554.55243"
+     inkscape:cy="142.55116"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="true"
@@ -602,11 +602,6 @@
        inkscape:connector-curvature="0" />
     <path
        style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="m 52.458039,30.908044 v 2"
-       id="path1294"
-       inkscape:connector-curvature="0" />
-    <path
-       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="m 64.958048,-4.5903803 h 5 V 15.90962"
        id="path1304"
        inkscape:connector-curvature="0" />
@@ -672,11 +667,6 @@
          x="69.627281"
          y="-27.372225"
          style="stroke-width:2.42472672">server</tspan></text>
-    <path
-       inkscape:connector-curvature="0"
-       id="path1154"
-       d="m 58.458049,29.409619 v 5"
-       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     <path
        style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="m 47.458049,25.909619 v 2"
