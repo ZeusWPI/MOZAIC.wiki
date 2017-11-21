@@ -2,7 +2,7 @@ The game server actually executes a game.
 
 The architecture attempts to take as much burden as possible from the game implementation.
 
-![architecture scheme](https://rawgit.com/wiki/ZeusWPI/MOZAIC/images/game_architecture.svg)
+![architecture scheme](https://rawgit.com/wiki/ZeusWPI/MOZAIC/images/gameserver.svg)
 
 
 ## Client Controller
