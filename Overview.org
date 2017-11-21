@@ -5,7 +5,7 @@ ranking, matchmaking, et cetera.
 
 This scheme shows how a match will traverse the MOZAIC architecture:
 
-[![architecture scheme](https://rawgit.com/wiki/ZeusWPI/MOZAIC/images/match_flow.png)](https://rawgit.com/wiki/ZeusWPI/MOZAIC/images/match_flow.svg)
+[[[https://rawgit.com/wiki/ZeusWPI/MOZAIC/images/match_flow.png]]](https://rawgit.com/wiki/ZeusWPI/MOZAIC/images/match_flow.svg)
 
 
 * Match creation
