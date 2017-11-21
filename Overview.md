@@ -53,4 +53,4 @@ game server starts the bots itself.
 
 ## Game
 
-The actual game implementation. Refer to its [wiki page](Game-server.md) for more information. 
+The actual game implementation. Refer to its [wiki page](Game-server) for more information. 
