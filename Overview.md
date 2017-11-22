@@ -8,11 +8,11 @@ This scheme shows how a match will traverse the MOZAIC architecture:
 [![architecture scheme](https://rawgit.com/wiki/ZeusWPI/MOZAIC/images/match_flow.png)](https://rawgit.com/wiki/ZeusWPI/MOZAIC/images/match_flow.svg)
 
 
-* Match creation
+# Match creation
 
 The lobby and matchmaker cooperate to define matches that should be executed.
 
-** Lobby
+## Lobby
 
 Clients connect to the lobby, and signal their status (for example available to
 play, actively looking for a game, or just idle).
@@ -23,15 +23,15 @@ test your bot against your friend's.
 In the current state, we do not have networked clients yet. The bot lobby is
 implemented as a static "database" (i.e. a json file).
 
-** Matchmaker
+## Matchmaker
 
 The matchmakers pulls bots from the lobby, and tries to make matches.
 
-* Match execution
+# Match execution
 
 The 'match execution' component executes match configs.
 
-** Filer
+## Filer
 
 The filer is responsible for all data storage, notably handling database access
 and log files. The filer provides a 'data access context' for a game. That is, a
@@ -41,7 +41,7 @@ The filer will create all required log handles and pass them to the game
 setup. After the game finishes, the filer will store the match information and
 outcome, along with the log files created.
 
-** Game setup
+## Game setup
 
 Given a match config and the required logging handles, the game setup creates
 the actual game structure. It prompts the clients to start their bots, possibly
@@ -51,6 +51,6 @@ lobby', the game will be started.
 In the current state, instead of asking the clients to start their bots, the
 game server starts the bots itself.
 
-** Game
+## Game
 
-The actual game implementation. Refer to its [[Game server][wiki page]] for more information.
+The actual game implementation. Refer to its [wiki page](Game-server) for more information. 
