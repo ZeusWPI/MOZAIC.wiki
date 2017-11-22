@@ -28,9 +28,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="0.70710678"
-     inkscape:cx="367.94832"
-     inkscape:cy="423.89908"
+     inkscape:zoom="1"
+     inkscape:cx="389.63602"
+     inkscape:cy="388.31113"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -64,7 +64,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -331,14 +331,14 @@
          id="tspan2429"
          sodipodi:role="line">match creation</tspan></text>
     <path
-       style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.8;stroke-dashoffset:0.97467935;stroke-opacity:1"
-       d="m 34.999998,9.0000079 0,20.0000001"
+       style="fill:none;stroke:#000000;stroke-width:0.10257734;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.82061874, 0.82061874;stroke-dashoffset:0.97467935;stroke-opacity:1"
+       d="m 34.999998,8.1956745 0,21.0442225"
        id="path2433"
        inkscape:connector-curvature="0" />
     <path
        inkscape:connector-curvature="0"
        id="path2435"
-       d="m 35,33.000008 0,15"
-       style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.8;stroke-dashoffset:0;stroke-opacity:1" />
+       d="m 35,32.322675 0,15.705556"
+       style="fill:none;stroke:#000000;stroke-width:0.10232483;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.81859862, 0.81859862;stroke-dashoffset:0;stroke-opacity:1" />
   </g>
 </svg>
